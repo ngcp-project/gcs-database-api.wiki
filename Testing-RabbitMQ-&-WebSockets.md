@@ -3,7 +3,7 @@
 ## Prerequisites
 [Docker Setup](https://github.com/Northrop-Grumman-Collaboration-Project/gcs-database-api/wiki/Docker-Setup)
 
-Setting up virtual environment
+## Setting up virtual environment
  
 ### Creating a virtual environment
 `python3 -m venv test`
@@ -12,10 +12,10 @@ Setting up virtual environment
 `(env) source test/bin/activate`
 
 2. Install the dependencies:
-`(env) python3 -m pip install -r requirements.txt`
+`(test) python3 -m pip install -r requirements.txt`
 
 3. Start server
-`(env) python app.py`
+`(test) python app.py`
 
 4. Install dependencies 
 `(test) pip install pika`
