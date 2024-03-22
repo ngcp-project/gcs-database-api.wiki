@@ -10,5 +10,5 @@ This page provides instructions on how to set up and test:
 
 ## Instructions
 1. Setup [Docker Container](https://github.com/Northrop-Grumman-Collaboration-Project/gcs-database-api/wiki/Docker-Setup)
-2. Set up [python virtual environment](https://github.com/Northrop-Grumman-Collaboration-Project/gcs-database-api/wiki/Python-Virtual-Environment-Setup)
+2. Set up [Python Virtual Environment](https://github.com/Northrop-Grumman-Collaboration-Project/gcs-database-api/wiki/Python-Virtual-Environment-Setup)
 3. ...
