@@ -1,6 +1,4 @@
 # Python Virtual Environment Setup
-## Prerequisites
-1. Install [Python](https://wiki.python.org/moin/BeginnersGuide/Download)
 
 ## Instructions
 1. Creating a virtual environment: `python3 -m venv test`
