@@ -1,5 +1,8 @@
 # Testing RabbitMQ & WebSockets
 
+## Prerequisites
+[Docker Setup](https://github.com/Northrop-Grumman-Collaboration-Project/gcs-database-api/wiki/Docker-Setup)
+
 Setting up virtual environment
  
 ### Creating a virtual environment
