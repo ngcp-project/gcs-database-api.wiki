@@ -6,8 +6,8 @@ This page provides instructions on how to set up and test:
 
 ## Prerequisites
 1. Install [.NET 7.0](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
-2. Setup [Docket Container](https://github.com/Northrop-Grumman-Collaboration-Project/gcs-database-api/wiki/Docker-Setup)
-3. Setup Python virtual environment
+2. Install [Python](https://wiki.python.org/moin/BeginnersGuide/Download)
+3. Setup [Docket Container](https://github.com/Northrop-Grumman-Collaboration-Project/gcs-database-api/wiki/Docker-Setup)
 
 ## Instructions
 1. Set up [python virtual environment](https://github.com/Northrop-Grumman-Collaboration-Project/gcs-database-api/wiki/Python-Virtual-Environment-Setup)
