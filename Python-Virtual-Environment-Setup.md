@@ -13,6 +13,6 @@
 
 5. Might need to install json: `(test) pip install json`
 
-6. run script: `(test) pyrhon3 test.py`
+6. run script: `(test) python3 test.py`
 
 Leaving the virtual environment: `deactivate`
