@@ -1,4 +1,4 @@
-# Docker Setup:
+# Docker Setup
 Docker container used to host the Redis and RabbitMQ servers 
 
 ## Instructions
