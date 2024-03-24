@@ -3,7 +3,7 @@
 ## Instructions
 1. Creating a virtual environment: `python3 -m venv test`
 
-2. Activating virtual environment: `(env) source test/bin/activate`
+2. Activating virtual environment: `source test/bin/activate`
 
 ~~Install the dependencies: (test) python3 -m pip install -r requirements.txt~~
 
