@@ -45,5 +45,5 @@ currentStageId=bob
 </aside>
 
 ```
-Posted MissionInfo: HTTP Code 200
+{"message":"Posted MissionInfo","error":"","data":""}
 ```
