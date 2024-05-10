@@ -43,7 +43,17 @@ currentStageId=bob
 			    "latitude": 1.0,
 			    "longitude": 2.0
 		    },
-            "searchArea": "polygon"
+            "searchArea": [
+		        {
+			        "latitude": 5.0,
+			        "longitude": 10.0
+		        },
+		        {
+			        "latitude": 5.0,
+			        "longitude": 10.0
+		        }
+	        ],
+            "localIP": "1.1.1.1"
         },
         {
             "vehicleName": "FRA",
@@ -51,7 +61,17 @@ currentStageId=bob
 			    "latitude": 1.5,
 			    "longitude": 3.0
 		    },
-            "searchArea": "circle"
+            "searchArea": [
+		        {
+			        "latitude": 1.0,
+			        "longitude": 2.0
+		        },
+		        {
+			        "latitude": 1.0,
+			        "longitude": 2.0
+		        }
+	        ],
+            "localIP": "197.10.10.1"
         }
     ]
 }
