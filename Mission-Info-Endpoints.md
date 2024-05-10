@@ -1,6 +1,6 @@
 ## MissionInfo (GET)
 
-- Example call: http://localhost:5135/MissionInfo
+- Example call: http://localhost:5135/MissionInfo?missionName=DoubleTap&currentStageId=bob
 
 <aside>
 ✍️ Input
