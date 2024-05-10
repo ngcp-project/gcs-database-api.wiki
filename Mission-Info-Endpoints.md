@@ -8,9 +8,7 @@
 </aside>
 
 ```json
-{
-    "missionName": "DoubleTap"
-}
+N/A due to query string
 ```
 
 <aside>
