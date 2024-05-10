@@ -45,6 +45,6 @@
 
 </aside>
 
-```json
+```
 Posted MissionInfo: HTTP Code 200
 ```
