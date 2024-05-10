@@ -34,46 +34,8 @@ currentStageId=bob
 
 ```json
 {
-    "missionName": "Search Area Time",
-    "stageName": "Initialize",
-    "vehicleKeys": [
-        {
-            "vehicleName": "ERU",
-            "target": {
-			    "latitude": 1.0,
-			    "longitude": 2.0
-		    },
-            "searchArea": [
-		        {
-			        "latitude": 5.0,
-			        "longitude": 10.0
-		        },
-		        {
-			        "latitude": 5.0,
-			        "longitude": 10.0
-		        }
-	        ],
-            "localIP": "1.1.1.1"
-        },
-        {
-            "vehicleName": "FRA",
-            "target": {
-			    "latitude": 1.5,
-			    "longitude": 3.0
-		    },
-            "searchArea": [
-		        {
-			        "latitude": 1.0,
-			        "longitude": 2.0
-		        },
-		        {
-			        "latitude": 1.0,
-			        "longitude": 2.0
-		        }
-	        ],
-            "localIP": "197.10.10.1"
-        }
-    ]
+    "missionName": "DoubleTap",
+    "currentStageId": "bob"
 }
 ```
 
@@ -83,9 +45,5 @@ currentStageId=bob
 </aside>
 
 ```json
-{
-    "message": "Initialized Mission Info",
-    "error": "",
-    "data": ""
-}
+{"message":"Posted MissionInfo","error":"","data":""}
 ```
