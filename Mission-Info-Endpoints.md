@@ -7,8 +7,9 @@
 
 </aside>
 
-```json
-N/A due to query string
+```txt
+missionName=DoubleTap
+currentStageId=bob
 ```
 
 <aside>
