@@ -1,7 +1,7 @@
 # Welcome to the GCS Database API wiki!
 
 ## Endpoint Documentation
-- [Emergency Stop Command](https://github.com/Northrop-Grumman-Collaboration-Project/gcs-database-api/wiki/Emergency-Stop-Command-Endpoint)
+- [Emergency Stop Command](https://github.com/Northrop-Grumman-Collaboration-Project/gcs-database-api/wiki/Emergency-Stop-Command-Endpoint-(VehicleStatus))
 - [Geofence Zones](https://github.com/Northrop-Grumman-Collaboration-Project/gcs-database-api/wiki/Geofence-Zones-Endpoints) 
 - [Mission Info](https://github.com/Northrop-Grumman-Collaboration-Project/gcs-database-api/wiki/Mission-Info-Endpoints)
 - [Mission Stages](https://github.com/Northrop-Grumman-Collaboration-Project/gcs-database-api/wiki/Mission-Stage-Endpoints)
