@@ -23,7 +23,7 @@ currentStageId=bob
 
 ---
 
-## MissionInfo (POST)
+## Mission Info Initialization (POST)
 
 - Example call: http://localhost:5135/MissionInfo
 
@@ -34,8 +34,26 @@ currentStageId=bob
 
 ```json
 {
-    "missionName": "DoubleTap",
-    "currentStageId": "bob"
+    "missionName": "Search Area Time",
+    "stageName": "Initialize",
+    "vehicleKeys": [
+        {
+            "vehicleName": "ERU",
+            "target": {
+			    "latitude": 1.0,
+			    "longitude": 2.0
+		    },
+            "searchArea": "polygon"
+        },
+        {
+            "vehicleName": "FRA",
+            "target": {
+			    "latitude": 1.5,
+			    "longitude": 3.0
+		    },
+            "searchArea": "circle"
+        }
+    ]
 }
 ```
 
@@ -44,6 +62,10 @@ currentStageId=bob
 
 </aside>
 
-```
-{"message":"Posted MissionInfo","error":"","data":""}
+```json
+{
+    "message": "Initialized Mission Info",
+    "error": "",
+    "data": ""
+}
 ```
