@@ -2,7 +2,7 @@
 
 ## Endpoint Documentation
 - [Emergency Stop Command](https://github.com/Northrop-Grumman-Collaboration-Project/gcs-database-api/wiki/Emergency-Stop-Command-Endpoint-(VehicleStatus))
-- [Geofence Zones](https://github.com/Northrop-Grumman-Collaboration-Project/gcs-database-api/wiki/Geofence-Zones-Endpoints) 
+- [Geofence Zones](https://github.com/Northrop-Grumman-Collaboration-Project/gcs-database-api/wiki/Geofence-Zones-Endpoint-(Zones)) 
 - [Mission Info](https://github.com/Northrop-Grumman-Collaboration-Project/gcs-database-api/wiki/Mission-Info-Endpoints)
 - [Mission Stages](https://github.com/Northrop-Grumman-Collaboration-Project/gcs-database-api/wiki/Mission-Stage-Endpoints)
 - [Vehicle Data](https://github.com/Northrop-Grumman-Collaboration-Project/gcs-database-api/wiki/Vehicle-Data-Endpoints)
