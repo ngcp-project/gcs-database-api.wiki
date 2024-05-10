@@ -23,7 +23,7 @@
 </aside>
 
 ```json
-{"message":"","error":"","data":"{\u0022keepIn\u0022:true,\u0022coordinates\u0022:[{\u0022latitude\u0022:1,\u0022longitude\u0022:2},{\u0022latitude\u0022:2.5,\u0022longitude\u0022:1.69}]}|{\u0022keepIn\u0022:true,\u0022coordinates\u0022:[{\u0022latitude\u0022:1,\u0022longitude\u0022:2},{\u0022latitude\u0022:2.5,\u0022longitude\u0022:1.69}]}|{\u0022keepIn\u0022:true,\u0022coordinates\u0022:[{\u0022latitude\u0022:2,\u0022longitude\u0022:2},{\u0022latitude\u0022:2.5,\u0022longitude\u0022:1.69}]}"}
+{"message":"","error":"","data":"{\u0022keepIn\u0022:true,\u0022coordinates\u0022:[{\u0022latitude\u0022:2,\u0022longitude\u0022:2},{\u0022latitude\u0022:2.5,\u0022longitude\u0022:1.69}]}"}
 ```
 
 ---
