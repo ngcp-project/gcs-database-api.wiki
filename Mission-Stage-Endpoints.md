@@ -9,37 +9,91 @@
 
 ```json
 {
-    "key": "testHello",
-    "stageId": "bob",
-    "stageName": "initialize",
-    "stageStatus": "NOT_STARTED",
-    "vehicleKeys": [
+    "missionName": "Search Area Time",
+    "stages": [
         {
-            "target": {
-                "latitude": 1.0,
-                "longitude": 2.0
-            },
-            "searchArea": [
+            "stageName": "Initialize",
+            "vehicleKeys": [
                 {
-                    "latitude": 6.0,
-                    "longitude": 5.5
+                    "vehicleName": "ERU",
+                    "target": {
+                        "latitude": 1.0,
+                        "longitude": 2.0
+                    },
+                    "searchArea": [
+                        {
+                            "latitude": 5.0,
+                            "longitude": 10.0
+                        },
+                        {
+                            "latitude": 5.0,
+                            "longitude": 10.0
+                        }
+                    ],
+                    "localIP": "1.1.1.1"
+                },
+                {
+                    "vehicleName": "FRA",
+                    "target": {
+                        "latitude": 1.5,
+                        "longitude": 3.0
+                    },
+                    "searchArea": [
+                        {
+                            "latitude": 1.0,
+                            "longitude": 2.0
+                        },
+                        {
+                            "latitude": 1.0,
+                            "longitude": 2.0
+                        }
+                    ],
+                    "localIP": "197.10.10.1"
                 }
-            ],
-            "localIP": "1.0.0.0"
+            ]
         },
         {
-            "target": {
-                "latitude": 2.5,
-                "longitude": 3.9
-            },
-            "searchArea": [
+            "stageName": "Operate",
+            "vehicleKeys": [
                 {
-                    "latitude": 9.0,
-                    "longitude": 15.6
+                    "vehicleName": "MRA",
+                    "target": {
+                        "latitude": 5.0,
+                        "longitude": 20.0
+                    },
+                    "searchArea": [
+                        {
+                            "latitude": 12.0,
+                            "longitude": 17.0
+                        },
+                        {
+                            "latitude": 19.0,
+                            "longitude": 125.0
+                        }
+                    ],
+                    "localIP": "1.1.1.1"
+                },
+                {
+                    "vehicleName": "FRA",
+                    "target": {
+                        "latitude": 1.5,
+                        "longitude": 3.0
+                    },
+                    "searchArea": [
+                        {
+                            "latitude": 1.0,
+                            "longitude": 2.0
+                        },
+                        {
+                            "latitude": 1.0,
+                            "longitude": 2.0
+                        }
+                    ],
+                    "localIP": "197.10.10.1"
                 }
-            ],
-            "localIP": "2.1.1.0"
+            ]
         }
+
     ]
 }
 ```
@@ -50,7 +104,11 @@
 </aside>
 
 ```json
-{"message":"Posted MissionStage","error":"","data":""}
+{
+    "message": "Posted MissionStage",
+    "error": "",
+    "data": ""
+}
 ```
 
 ---
