@@ -1,4 +1,33 @@
-## MissionStage(POST)
+## MissionStage (GET)
+
+- Example call: http://localhost:5135/MissionStage?missionName=Search%20Area%20Time&stageName=Initialize
+
+<aside>
+✍️ Input
+
+</aside>
+
+```txt
+missionName=Search Area Time
+stageName=Initialize
+```
+
+<aside>
+🤖 Output
+
+</aside>
+
+```json
+{
+    "message": "Found MissionStage",
+    "error": "",
+    "data": "{\"stageName\":\"Initialize\",\"stageStatus\":0,\"vehicleKeys\":[{\"vehicleName\":\"ERU\",\"target\":{\"latitude\":1,\"longitude\":2},\"searchArea\":[{\"latitude\":5,\"longitude\":10},{\"latitude\":5,\"longitude\":10}],\"localIP\":\"1.1.1.1\"},{\"vehicleName\":\"FRA\",\"target\":{\"latitude\":1.5,\"longitude\":3},\"searchArea\":[{\"latitude\":1,\"longitude\":2},{\"latitude\":1,\"longitude\":2}],\"localIP\":\"197.10.10.1\"}]}"
+}
+```
+
+---
+
+## MissionStage (POST)
 
 - Example call: http://localhost:5135/MissionStage
 
