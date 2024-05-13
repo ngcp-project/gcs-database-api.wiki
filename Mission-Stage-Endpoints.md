@@ -63,8 +63,7 @@ stageName=Initialize
                             "latitude": 5.0,
                             "longitude": 10.0
                         }
-                    ],
-                    "localIP": "1.1.1.1"
+                    ]
                 },
                 {
                     "vehicleName": "FRA",
@@ -81,8 +80,7 @@ stageName=Initialize
                             "latitude": 1.0,
                             "longitude": 2.0
                         }
-                    ],
-                    "localIP": "197.10.10.1"
+                    ]
                 }
             ]
         },
@@ -104,8 +102,7 @@ stageName=Initialize
                             "latitude": 19.0,
                             "longitude": 125.0
                         }
-                    ],
-                    "localIP": "1.1.1.1"
+                    ]
                 },
                 {
                     "vehicleName": "FRA",
@@ -122,8 +119,7 @@ stageName=Initialize
                             "latitude": 1.0,
                             "longitude": 2.0
                         }
-                    ],
-                    "localIP": "197.10.10.1"
+                    ]
                 }
             ]
         }
@@ -159,7 +155,7 @@ stageName=Initialize
 ```json
 {
     "missionName": "Search Area Time",
-    "stageName": "Initialize",
+    "stageName": "Initialize"
 }
 ```
 
