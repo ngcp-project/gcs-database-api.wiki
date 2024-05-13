@@ -1,27 +1,3 @@
-## MissionStage (GET)
-
-- Example call: http://localhost:5135/MissionStage?stageId=bob
-
-<aside>
-✍️ Input
-
-</aside>
-
-```
-stageId=bob
-```
-
-<aside>
-🤖 Output (data property)
-
-</aside>
-
-```json
-{"message":"","error":"","data":"\u0022key\u0022:\u0022testHello\u0022,\u0022stageId\u0022:\u0022bob\u0022,\u0022stageName\u0022:\u0022initialize\u0022,\u0022stageStatus\u0022:0,\u0022vehicleKeys\u0022:[{\u0022vehicleName\u0022:null,\u0022IsManual\u0022:true,\u0022Target\u0022:{\u0022latitude\u0022:1,\u0022longitude\u0022:2},\u0022SearchArea\u0022:[{\u0022latitude\u0022:6,\u0022longitude\u0022:5.5}],\u0022localIP\u0022:\u00221.0.0.0\u0022},{\u0022vehicleName\u0022:null,\u0022IsManual\u0022:true,\u0022Target\u0022:{\u0022latitude\u0022:2.5,\u0022longitude\u0022:3.9},\u0022SearchArea\u0022:[{\u0022latitude\u0022:9,\u0022longitude\u0022:15.6}],\u0022localIP\u0022:\u00222.1.1.0\u0022}]}"}
-```
-
----
-
 ## MissionStage(POST)
 
 - Example call: http://localhost:5135/MissionStage
