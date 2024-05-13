@@ -1,6 +1,6 @@
 ## MissionInfo (GET)
 
-- Example call: http://localhost:5135/MissionInfo?missionName=DoubleTap&currentStageId=bob
+- Example call: http://localhost:5135/MissionInfo?missionName=Search%20Area%20Time
 
 <aside>
 ✍️ Input
@@ -8,8 +8,7 @@
 </aside>
 
 ```txt
-missionName=DoubleTap
-currentStageId=bob
+missionName=Search Area Time
 ```
 
 <aside>
@@ -18,7 +17,11 @@ currentStageId=bob
 </aside>
 
 ```json
-{"missionName":"DoubleTap","currentStageId":"bob"}
+{
+    "message": "",
+    "error": "",
+    "data": "{\"missionName\":\"Search Area Time\",\"currentStageId\":\"Initialize\",\"stages\":[{\"stageName\":\"Initialize\",\"stageStatus\":0,\"vehicleKeys\":[{\"vehicleName\":\"ERU\",\"target\":{\"latitude\":1,\"longitude\":2},\"searchArea\":[{\"latitude\":5,\"longitude\":10},{\"latitude\":5,\"longitude\":10}]},{\"vehicleName\":\"FRA\",\"target\":{\"latitude\":1.5,\"longitude\":3},\"searchArea\":[{\"latitude\":1,\"longitude\":2},{\"latitude\":1,\"longitude\":2}]}]}]}"
+}
 ```
 
 ---
@@ -86,7 +89,8 @@ currentStageId=bob
 
 ```json
 {
-"message": "Posted MissionInfo",
-"error": "",
-"data": ""}
+    "message": "Posted MissionInfo",
+    "error": "",
+    "data": ""
+}
 ```
