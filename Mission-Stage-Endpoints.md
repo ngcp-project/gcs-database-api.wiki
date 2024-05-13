@@ -54,3 +54,34 @@
 ```
 
 ---
+
+## MissionStage (DELETE)
+
+- Example call: http://localhost:5135/MissionStage
+
+<aside>
+✍️ Input
+
+</aside>
+
+```json
+{
+    "missionName": "Search Area Time",
+    "stageName": "Initialize",
+}
+```
+
+<aside>
+🤖 Output
+
+</aside>
+
+```json
+{
+    "message": "Deleted MissionStage",
+    "error": "",
+    "data": ""
+}
+```
+
+---
