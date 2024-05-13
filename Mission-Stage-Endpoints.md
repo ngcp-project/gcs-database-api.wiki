@@ -31,6 +31,11 @@ stageName=Initialize
 
 - Example call: http://localhost:5135/MissionStage
 
+### Notes
+- Used for adding a new Mission Stage and modifying an existing Mission Stage
+- Made under the assumption that Frontend will send ALL stages associated with a mission, regardless if modified or not.
+
+
 <aside>
 ✍️ Input
 
