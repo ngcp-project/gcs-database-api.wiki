@@ -75,7 +75,7 @@
 
 ```json
 {
-    "keepIn": true,
+    "keepIn": false,
 	"coordinates": [
 		{
 			"latitude": 2.0,
