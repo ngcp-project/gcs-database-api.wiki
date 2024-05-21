@@ -92,3 +92,32 @@ missionName=Search Area Time
     "data": ""
 }
 ```
+
+## Update Current Stage (POST)
+
+- Example call: http://localhost:5135/CurrentStage
+
+<aside>
+✍️ Input
+
+</aside>
+
+```json
+{
+    "missionName": "Search Area Time",
+    "currentStage": "Initialize"
+}
+```
+
+<aside>
+🤖 Output
+
+</aside>
+
+```json
+{
+    "message": "Posted MissionInfo",
+    "error": "",
+    "data": ""
+}
+```
