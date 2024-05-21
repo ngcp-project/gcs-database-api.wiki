@@ -129,7 +129,6 @@ missionName=Search Area Time
 ```json
 {
     "missionName": "Search Area Time",
-    "currentStage": "Initialize"
 }
 ```
 
@@ -140,7 +139,7 @@ missionName=Search Area Time
 
 ```json
 {
-    "message": "Posted MissionInfo",
+    "message": "Updated CurrentStage to ...",
     "error": "",
     "data": ""
 }
