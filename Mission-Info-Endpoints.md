@@ -117,7 +117,7 @@ missionName=Search Area Time
 }
 ```
 
-## Update Current Stage (POST)
+## Increment Current Stage (POST)
 
 - Example call: http://localhost:5135/CurrentStage
 
