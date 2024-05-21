@@ -33,7 +33,31 @@ missionName=Search Area Time
 - The stages are indexed based on increasing order of the missions (ex. 1st stage is index 0, 2nd stage is index 1, 3rd stage is index 2, etc.)
 
 <aside>
-✍️ Input
+✍️ Input with null Target and Search Area
+
+</aside>
+
+```json
+{
+    "missionName": "Search Area Time",
+    "stageName": "Initialize",
+    "vehicleKeys": [
+        {
+            "vehicleName": "ERU",
+            "target": null,
+            "searchArea": null
+        },
+        {
+            "vehicleName": "FRA",
+            "target": null,
+            "searchArea": null
+        }
+    ]
+}
+```
+
+<aside>
+✍️ Input with Target and Search Area coordinates defined
 
 </aside>
 
