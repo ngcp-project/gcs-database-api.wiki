@@ -29,6 +29,9 @@ missionName=Search Area Time
 ## Mission Info Initialization (POST)
 
 - Example call: http://localhost:5135/MissionInfo
+### Purpose
+Creates a Mission Info object initialized with an array of Mission Stages. The POST endpoint requires that one Mission Stage's information be initialized along side with the Mission Info object. When calling the Mission Stages POST endpoint, the endpoint will override the Mission Info object provided that the Mission Info object is already created. 
+
 ### Notes
 - The stages are indexed based on increasing order of the missions (ex. 1st stage is index 0, 2nd stage is index 1, 3rd stage is index 2, etc.)
 
